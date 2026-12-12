@@ -4,6 +4,8 @@
   <a href="README.ja.md">日本語</a>
 </p>
 
+<p align="center"><img src="./assets/mascot.png" alt="xzawed mascot bot" width="180"></p>
+
 <h1 align="center">Seungho Lee</h1>
 
 <p align="center">

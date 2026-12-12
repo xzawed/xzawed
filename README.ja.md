@@ -4,6 +4,8 @@
   <strong>日本語</strong>
 </p>
 
+<p align="center"><img src="./assets/mascot.png" alt="xzawed マスコットボット" width="180"></p>
+
 <h1 align="center">Seungho Lee</h1>
 
 <p align="center">

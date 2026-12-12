@@ -4,6 +4,8 @@
   <a href="README.ja.md">日本語</a>
 </p>
 
+<p align="center"><img src="./assets/mascot.png" alt="xzawed 마스코트 봇" width="180"></p>
+
 <h1 align="center">이승호</h1>
 
 <p align="center">

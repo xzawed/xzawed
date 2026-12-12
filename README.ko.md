@@ -11,7 +11,7 @@
   · 서울, 대한민국
 </p>
 
-안녕하세요. xzawed입니다. 개발자를 위한 오픈소스 도구를 만들어 공개하고 있습니다.
+<p align="center">안녕하세요. xzawed입니다. 개발자를 위한 오픈소스 도구를 만들어 공개하고 있습니다.</p>
 
 <p align="center">🇺🇸🇰🇷 MAGA · MKGA · 🖤💙🖤 Back the Blue</p>
 

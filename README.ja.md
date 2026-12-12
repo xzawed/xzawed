@@ -6,14 +6,12 @@
 
 <p align="center"><img src="./assets/mascot.png" alt="xzawed マスコットボット" width="180"></p>
 
-<h1 align="center">Seungho Lee</h1>
-
 <p align="center">
   <a href="https://github.com/xzawed"><code>xzawed</code></a>
   · ソウル、大韓民国
 </p>
 
-こんにちは。Seungho Lee（イ・スンホ）です。開発者向けのオープンソースツールを公開しています。
+こんにちは。xzawedです。開発者向けのオープンソースツールを公開しています。
 
 <p align="center">🇺🇸🇰🇷 MAGA · MKGA · 🖤💙🖤 Back the Blue</p>
 

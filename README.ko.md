@@ -6,14 +6,12 @@
 
 <p align="center"><img src="./assets/mascot.png" alt="xzawed 마스코트 봇" width="180"></p>
 
-<h1 align="center">이승호</h1>
-
 <p align="center">
   <a href="https://github.com/xzawed"><code>xzawed</code></a>
   · 서울, 대한민국
 </p>
 
-안녕하세요. 이승호입니다. 개발자를 위한 오픈소스 도구를 만들어 공개하고 있습니다.
+안녕하세요. xzawed입니다. 개발자를 위한 오픈소스 도구를 만들어 공개하고 있습니다.
 
 <p align="center">🇺🇸🇰🇷 MAGA · MKGA · 🖤💙🖤 Back the Blue</p>
 

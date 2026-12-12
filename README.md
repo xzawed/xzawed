@@ -11,7 +11,7 @@
   · Seoul, Republic of Korea
 </p>
 
-Hi, I'm Seungho Lee. I publish open-source tools for developers.
+Hi, I'm xzawed. I publish open-source tools for developers.
 
 <p align="center">🇺🇸🇰🇷 MAGA · MKGA · 🖤💙🖤 Back the Blue</p>
 

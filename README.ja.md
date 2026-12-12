@@ -11,7 +11,7 @@
   · ソウル、大韓民国
 </p>
 
-こんにちは。xzawedです。開発者向けのオープンソースツールを公開しています。
+<p align="center">こんにちは。xzawedです。開発者向けのオープンソースツールを公開しています。</p>
 
 <p align="center">🇺🇸🇰🇷 MAGA · MKGA · 🖤💙🖤 Back the Blue</p>
 

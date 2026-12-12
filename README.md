@@ -6,8 +6,6 @@
 
 <p align="center"><img src="./assets/mascot.png" alt="xzawed mascot bot" width="180"></p>
 
-<h1 align="center">Seungho Lee</h1>
-
 <p align="center">
   <a href="https://github.com/xzawed"><code>xzawed</code></a>
   · Seoul, Republic of Korea
